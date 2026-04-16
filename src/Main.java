@@ -24,6 +24,8 @@ public class Main {
             System.out.println("4: \t Fibonacci iterativo");
             System.out.println("5: \t Fibonacci recursivo");
             System.out.println("6: \t Trabalhando com vetor");
+            System.out.println("7: \t Fatorial Iterativo");
+            System.out.println("8: \t Fatorial Recursivo");
             System.out.println("0: \t SAIR");
             System.out.print(":> ");
             try {
@@ -97,6 +99,20 @@ public class Main {
                             System.out.println(retorno[i]);
                         }
                     }
+
+
+                    case 7 -> {
+                        System.out.print("Digite o número: ");
+                        int numero = Integer.parseInt(entrada.next());
+                        FatorialIterativo.CalculcularFI(numero);
+                    }
+
+                    case 8 -> {
+                        System.out.print("Digite o número: ");
+                        int numero = Integer.parseInt(entrada.next());
+                        FatorialIterativo.CalculcularFI(numero);
+                    }
+
                     default -> {
                         if(opt != 0){
                             System.out.println("Opção inválida, tente novamente...");
